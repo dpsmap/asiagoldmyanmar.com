@@ -1,0 +1,2 @@
+# asiagoldmyanmar.com
+asiagold myanmar
